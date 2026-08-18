@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Por que Lula deve ser reeleito</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #090909;
+      color: #fff;
+    }
+
+    /* ================================
+       BANNER DE FUNDO
+       ================================ */
+
+    .hero {
+      min-height: 100vh;
+
+      /* COLOQUE SUA IMAGEM AQUI */
+      background-image:
+        linear-gradient(
+          rgba(0, 0, 0, 0.70),
+          rgba(0, 0, 0, 0.82)
+        ),
+        url("");
+
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      padding: 50px 20px;
+    }
+
+    .content {
+      width: 100%;
+      max-width: 900px;
+      text-align: center;
+    }
+
+    /* ================================
+       TAG
+       ================================ */
+
+    .tag {
+      display: inline-block;
+
+      background: #d90000;
+      color: white;
+
+      padding: 9px 18px;
+      border-radius: 30px;
+
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1px;
+
+      margin-bottom: 22px;
+
+      box-shadow: 0 5px 20px rgba(217, 0, 0, .35);
+    }
+
+    /* ================================
+       TÍTULO
+       ================================ */
+
+    h1 {
+      font-size: clamp(42px, 8vw, 78px);
+      line-height: .92;
+      font-weight: 900;
+
+      margin-bottom: 22px;
+
+      text-transform: uppercase;
+    }
+
+    h1 .red {
+      color: #ff1717;
+    }
+
+    /* ================================
+       SUBTÍTULO
+       ================================ */
+
+    .subtitle {
+      max-width: 700px;
+      margin: 0 auto 35px;
+
+      font-size: 19px;
+      line-height: 1.5;
+
+      color: #ddd;
+    }
+
+    /* ================================
+       ÁREA DO E-BOOK
+       ================================ */
+
+    .book-area {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      margin: 20px auto 35px;
+    }
+
+    .book {
+      width: 250px;
+      max-width: 80vw;
+
+      border-radius: 8px;
+
+      box-shadow:
+        0 25px 60px rgba(0,0,0,.7),
+        0 0 35px rgba(217,0,0,.25);
+
+      transition: .3s;
+    }
+
+    .book:hover {
+      transform: translateY(-8px) rotate(-1deg);
+    }
+
+    /* ================================
+       BOTÃO
+       ================================ */
+
+    .cta {
+      display: inline-block;
+
+      background: #e00000;
+      color: white;
+
+      padding: 20px 45px;
+
+      border-radius: 8px;
+
+      text-decoration: none;
+
+      font-size: 19px;
+      font-weight: 900;
+
+      box-shadow:
+        0 10px 30px rgba(224,0,0,.35);
+
+      transition: .2s;
+    }
+
+    .cta:hover {
+      background: #ff1111;
+      transform: translateY(-3px) scale(1.02);
+    }
+
+    .price {
+      margin-top: 13px;
+
+      color: #aaa;
+
+      font-size: 13px;
+    }
+
+    /* ================================
+       COMPARTILHAMENTO
+       ================================ */
+
+    .share {
+      max-width: 500px;
+
+      margin: 40px auto 0;
+
+      padding: 20px;
+
+      background: rgba(255,255,255,.08);
+
+      border: 1px solid rgba(255,255,255,.12);
+
+      border-radius: 10px;
+
+      backdrop-filter: blur(8px);
+    }
+
+    .share strong {
+      font-size: 16px;
+    }
+
+    .share button {
+      margin-top: 14px;
+
+      padding: 11px 20px;
+
+      background: transparent;
+
+      border: 1px solid #ff3333;
+
+      color: #ff3333;
+
+      border-radius: 6px;
+
+      font-weight: 800;
+
+      cursor: pointer;
+
+      transition: .2s;
+    }
+
+    .share button:hover {
+      background: #e00000;
+      color: white;
+    }
+
+    /* ================================
+       RODAPÉ
+       ================================ */
+
+    .footer {
+      margin-top: 25px;
+
+      color: #777;
+
+      font-size: 11px;
+    }
+
+    /* ================================
+       CELULAR
+       ================================ */
+
+    @media (max-width: 600px) {
+
+      .hero {
+        padding: 35px 15px;
+      }
+
+      h1 {
+        font-size: 46px;
+      }
+
+      .subtitle {
+        font-size: 16px;
+      }
+
+      .book {
+        width: 210px;
+      }
+
+      .cta {
+        width: 100%;
+        padding: 19px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+
+    <div class="content">
+
+      <div class="tag">
+        E-BOOK DIGITAL
+      </div>
+
+      <h1>
+         Por que Lula deve ser  <span class="red">reeleito</span>
+      </h1>
+
+      <p class="subtitle">
+        Argumentos, fatos,  e opiniões reunidas
+        em um único e-book para quem acha que lula deve ser reeleito.
+      </p>
+
+
+      <!-- ==============================
+           CAPA DO E-BOOK
+
+           Troque "capa-ebook.jpg"
+           pelo nome da sua imagem.
+           ============================== -->
+
+      <div class="book-area">
+
+        <img
+          src="Lula.png"
+          alt="Capa do e-book"
+          class="book"
+        >
+
+      </div>
+
+
+      <!-- ==============================
+           BOTÃO DA CACTO
+           ============================== -->
+
+      <a
+        href="#"
+        id="buyButton"
+        class="cta"
+      >
+        QUERO O E-BOOK
+      </a>
+
+      <div class="price">
+        Acesso digital • Leia no celular, tablet ou computador
+      </div>
+
+
+      <!-- ==============================
+           COMPARTILHAMENTO
+           ============================== -->
+
+      <div class="share">
+
+        <strong>
+          Conhece alguém que vota no bozo mande pra ele? 😂
+        </strong>
+
+        <br>
+
+      </div>
+
+
+      <div class="footer">
+        Material de caráter informativo e opinativo.
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <script>
+
+    /* =====================================
+       LINK DA SUA PÁGINA NA CACTO
+       ===================================== */
+
+    const CACTO_LINK =
+      "COLE_AQUI_SEU_LINK_DA_CACTO";
+
+    document.getElementById("buyButton").href =
+      CACTO_LINK;
+
+
+    /* =====================================
+       COMPARTILHAMENTO
+       ===================================== */
+
+    const shareButton =
+      document.getElementById("shareButton");
+
+    shareButton.addEventListener("click", async () => {
+
+      const shareData = {
+        title: "Lula x Bolsonaro — E-book",
+
+        text:
+          "Conhece alguém que vai querer discutir esse assunto? 😂",
+
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+
+        try {
+
+          await navigator.share(shareData);
+
+        } catch (error) {
+
+          console.log("Compartilhamento cancelado.");
+
+        }
+
+      } else {
+
+        await navigator.clipboard.writeText(
+          window.location.href
+        );
+
+        shareButton.textContent =
+          "LINK COPIADO!";
+
+        setTimeout(() => {
+
+          shareButton.textContent =
+            "MANDAR PARA UM AMIGO";
+
+        }, 2000);
+
+      }
+
+    });
+
+  </script>
+
+</body>
+</html>
+```
